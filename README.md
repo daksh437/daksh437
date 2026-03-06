@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi 👋 I'm Daksh
 
-<!--
-**daksh437/daksh437** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Flutter Developer passionate about building mobile applications.
 
-Here are some ideas to get you started:
+## 🚀 Projects
+- InstaFlow – Social media management app
+- CrypZap – Flutter earning app
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🧠 Skills
+- Flutter
+- Firebase
+- Dart
+- Mobile App Development
+- Generative AI
+
+## 🌱 Currently Learning
+- Advanced Flutter development
+- AI integration in mobile apps
+
+## 🔗 Connect with me
+LinkedIn: https://www.linkedin.com
+GitHub: https://github.com/daksh437
